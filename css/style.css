@@ -1,0 +1,136 @@
+/* 🎀 Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: radial-gradient(circle at top, #f8f4fb 0%, #e6d8f5 100%);
+    color: #333;
+}
+
+/* 🏷️ Encabezado */
+header {
+    background: linear-gradient(90deg, #b57edc, #c8a2c8);
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    margin: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffeb99;
+}
+
+/* 🛍️ Catálogo */
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+/* 📦 Tarjetas de producto */
+.producto {
+    width: 300px;
+    background: white;
+    border: 2px solid #c8a2c8;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,.25);
+}
+
+/* 🖼️ Imagen */
+.producto img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+
+/* 📝 Título */
+.producto h3 {
+    margin-top: 15px;
+    color: #7a4eb2;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* 📖 Descripción */
+.producto p {
+    margin: 15px 0;
+    color: #555;
+}
+
+/* 💲 Precio */
+.precio {
+    display: block;
+    font-size: 24px;
+    color: #4caf50;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* 🔘 Botón */
+button {
+    background: linear-gradient(90deg, #b57edc, #c8a2c8);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #c8a2c8, #b57edc);
+}
+
+/* 📌 Pie de página */
+footer {
+    background: linear-gradient(90deg, #b57edc, #c8a2c8);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+

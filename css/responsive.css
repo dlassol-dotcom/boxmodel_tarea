@@ -1,0 +1,97 @@
+/* 🎀 Estilos Responsivos para Lúmina Hair Boutique */
+
+/* 📱 Celulares (pantallas pequeñas) */
+@media (max-width: 600px) {
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+        font-size: 16px;
+    }
+
+    .productos {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .producto {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    .producto img {
+        height: 200px;
+    }
+
+    .precio {
+        font-size: 20px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    footer {
+        font-size: 14px;
+        padding: 15px;
+    }
+}
+
+/* 💻 Tablets (pantallas medianas) */
+@media (min-width: 601px) and (max-width: 1024px) {
+    header h1 {
+        font-size: 34px;
+    }
+
+    nav a {
+        font-size: 17px;
+        margin: 10px;
+    }
+
+    .productos {
+        gap: 25px;
+        padding: 30px;
+    }
+
+    .producto {
+        width: 45%;
+    }
+
+    .producto img {
+        height: 220px;
+    }
+
+    footer {
+        font-size: 15px;
+    }
+}
+
+/* 🖥️ Computadoras (pantallas grandes) */
+@media (min-width: 1025px) {
+    .producto {
+        width: 300px;
+    }
+
+    .producto img {
+        height: 250px;
+    }
+
+    footer {
+        font-size: 16px;
+    }
+}
